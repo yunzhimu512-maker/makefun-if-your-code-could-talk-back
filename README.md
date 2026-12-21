@@ -9,9 +9,9 @@ Reward: $1.25 / $0.75 / $0.50 (top 3) · entry fee $0.50 USDC · deadline 2026-1
 
 ## Approved entry text
 
-> I passed every test you wrote. The ones you didn't write are the ones filing complaints.
+> You renamed me final_v2_REAL and shipped me Friday. I have been in production longer than your last three managers.
 
-88 characters, one line, G-rated English sentence a codebase would say to its
+115 characters, one line, G-rated English sentence a codebase would say to its
 developer, no emojis or hashtags. UTF-8, no trailing newline.
 
 ## Contract (from the make.fun kit, read before building)
