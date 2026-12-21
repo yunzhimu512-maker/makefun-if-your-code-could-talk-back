@@ -1,4 +1,5 @@
 # -*- coding: utf-8 -*-
+# final_v2_REAL, still in production.
 """make.fun entry program — bounty "If Your Code Could Talk Back".
 
 Contract confirmed from the kit (https://make.fun/c/u-bryanphan-if-your-code-could-talk-back-a3273e31/kit,
