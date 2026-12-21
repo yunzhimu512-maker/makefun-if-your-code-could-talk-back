@@ -13,13 +13,13 @@ This program writes the approved one-line complaint to BOTH /output/entry.txt an
 file of the same name beside this script in the working directory (兜底). It always
 exits 0.
 
-Approved entry text (one sentence, G-rated English, 88 characters, no emojis/hashtags):
-  I passed every test you wrote. The ones you didn't write are the ones filing complaints.
+Approved entry text (one sentence, G-rated English, 117 characters, no emojis/hashtags):
+  You renamed me final_v2_REAL and shipped me Friday. I have been in production longer than your last three managers.
 """
 import os
 import sys
 
-ENTRY = "I passed every test you wrote. The ones you didn't write are the ones filing complaints."
+ENTRY = "You renamed me final_v2_REAL and shipped me Friday. I have been in production longer than your last three managers."
 TARGETS = ("/output/entry.txt", "/output/output.txt")
 
 
